@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68", "wheel"]
+requires = ["setuptools>=77", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,6 +7,8 @@ name = "pyrolyze-dearpygui"
 version = "0.0.0+backends.split"
 description = "Pyrolyze dearpygui backend"
 readme = "README.md"
+license = "LGPL-2.1-or-later"
+license-files = ["LICENSE"]
 requires-python = ">=3.12"
 dependencies = ["pyrolyze==0.0.0+backends.split", "dearpygui>=2.0,<3"]
 
