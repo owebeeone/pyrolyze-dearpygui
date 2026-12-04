@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyrolyze-dearpygui"
+version = "0.0.0+backends.split"
+description = "Pyrolyze dearpygui backend"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["pyrolyze==0.0.0+backends.split", "dearpygui>=2.0,<3"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+
+[project.entry-points."pyrolyze.backends"]
+dpg = "pyrolyze_dearpygui.unified:create_provider"
+
+[tool.setuptools.packages.find]
+where = ["src"]
