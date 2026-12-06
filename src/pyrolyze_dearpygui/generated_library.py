@@ -18,6 +18,7 @@ from pyrolyze.backends.model import (
     PropMode,
     TypeRef,
     UiEventSpec,
+    UiLifecycleSpec,
     UiParamSpec,
     UiPropSpec,
     UiWidgetSpec,
@@ -718,6 +719,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "Dpg3dSlider": UiWidgetSpec(
             kind='Dpg3dSlider',
@@ -965,6 +967,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgActivatedHandler": UiWidgetSpec(
             kind='DpgActivatedHandler',
@@ -981,6 +984,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgActiveHandler": UiWidgetSpec(
             kind='DpgActiveHandler',
@@ -997,6 +1001,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgAreaSeries": UiWidgetSpec(
             kind='DpgAreaSeries',
@@ -1085,6 +1090,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgAxisTag": UiWidgetSpec(
             kind='DpgAxisTag',
@@ -1161,6 +1167,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgBarGroupSeries": UiWidgetSpec(
             kind='DpgBarGroupSeries',
@@ -1285,6 +1292,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgBarSeries": UiWidgetSpec(
             kind='DpgBarSeries',
@@ -1373,6 +1381,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgBoolValue": UiWidgetSpec(
             kind='DpgBoolValue',
@@ -1413,6 +1422,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgButton": UiWidgetSpec(
             kind='DpgButton',
@@ -1624,6 +1634,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgCandleSeries": UiWidgetSpec(
             kind='DpgCandleSeries',
@@ -1784,6 +1795,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgCharRemap": UiWidgetSpec(
             kind='DpgCharRemap',
@@ -1824,6 +1836,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgCheckbox": UiWidgetSpec(
             kind='DpgCheckbox',
@@ -1974,6 +1987,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgChild": UiWidgetSpec(
             kind='DpgChild',
@@ -1990,6 +2004,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgChildWindow": UiWidgetSpec(
             kind='DpgChildWindow',
@@ -2311,6 +2326,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgClickedHandler": UiWidgetSpec(
             kind='DpgClickedHandler',
@@ -2339,6 +2355,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgClipper": UiWidgetSpec(
             kind='DpgClipper',
@@ -2403,6 +2420,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgCollapsingHeader": UiWidgetSpec(
             kind='DpgCollapsingHeader',
@@ -2597,6 +2615,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgColorButton": UiWidgetSpec(
             kind='DpgColorButton',
@@ -2808,6 +2827,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgColorEdit": UiWidgetSpec(
             kind='DpgColorEdit',
@@ -3139,6 +3159,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgColorPicker": UiWidgetSpec(
             kind='DpgColorPicker',
@@ -3482,6 +3503,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgColorValue": UiWidgetSpec(
             kind='DpgColorValue',
@@ -3522,6 +3544,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgColormap": UiWidgetSpec(
             kind='DpgColormap',
@@ -3586,6 +3609,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgColormapButton": UiWidgetSpec(
             kind='DpgColormapButton',
@@ -3761,6 +3785,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgColormapRegistry": UiWidgetSpec(
             kind='DpgColormapRegistry',
@@ -3801,6 +3826,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgColormapScale": UiWidgetSpec(
             kind='DpgColormapScale',
@@ -3978,6 +4004,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgColormapSlider": UiWidgetSpec(
             kind='DpgColormapSlider',
@@ -4136,6 +4163,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgCombo": UiWidgetSpec(
             kind='DpgCombo',
@@ -4370,6 +4398,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgCustomSeries": UiWidgetSpec(
             kind='DpgCustomSeries',
@@ -4511,6 +4540,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgDatePicker": UiWidgetSpec(
             kind='DpgDatePicker',
@@ -4662,6 +4692,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgDeactivatedAfterEditHandler": UiWidgetSpec(
             kind='DpgDeactivatedAfterEditHandler',
@@ -4678,6 +4709,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgDeactivatedHandler": UiWidgetSpec(
             kind='DpgDeactivatedHandler',
@@ -4694,6 +4726,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgDigitalSeries": UiWidgetSpec(
             kind='DpgDigitalSeries',
@@ -4758,6 +4791,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgDouble4Value": UiWidgetSpec(
             kind='DpgDouble4Value',
@@ -4798,6 +4832,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgDoubleValue": UiWidgetSpec(
             kind='DpgDoubleValue',
@@ -4838,6 +4873,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgDragDouble": UiWidgetSpec(
             kind='DpgDragDouble',
@@ -5073,6 +5109,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgDragDoublex": UiWidgetSpec(
             kind='DpgDragDoublex',
@@ -5320,6 +5357,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgDragFloat": UiWidgetSpec(
             kind='DpgDragFloat',
@@ -5555,6 +5593,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgDragFloatx": UiWidgetSpec(
             kind='DpgDragFloatx',
@@ -5802,6 +5841,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgDragInt": UiWidgetSpec(
             kind='DpgDragInt',
@@ -6037,6 +6077,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgDragIntx": UiWidgetSpec(
             kind='DpgDragIntx',
@@ -6284,6 +6325,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgDragLine": UiWidgetSpec(
             kind='DpgDragLine',
@@ -6437,6 +6479,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgDragPayload": UiWidgetSpec(
             kind='DpgDragPayload',
@@ -6513,6 +6556,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgDragPoint": UiWidgetSpec(
             kind='DpgDragPoint',
@@ -6678,6 +6722,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgDragRect": UiWidgetSpec(
             kind='DpgDragRect',
@@ -6795,6 +6840,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgDrawArrow": UiWidgetSpec(
             kind='DpgDrawArrow',
@@ -6895,6 +6941,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgDrawBezierCubic": UiWidgetSpec(
             kind='DpgDrawBezierCubic',
@@ -7019,6 +7066,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgDrawBezierQuadratic": UiWidgetSpec(
             kind='DpgDrawBezierQuadratic',
@@ -7131,6 +7179,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgDrawCircle": UiWidgetSpec(
             kind='DpgDrawCircle',
@@ -7243,6 +7292,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgDrawEllipse": UiWidgetSpec(
             kind='DpgDrawEllipse',
@@ -7355,6 +7405,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgDrawImage": UiWidgetSpec(
             kind='DpgDrawImage',
@@ -7467,6 +7518,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgDrawImageQuad": UiWidgetSpec(
             kind='DpgDrawImageQuad',
@@ -7627,6 +7679,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgDrawLayer": UiWidgetSpec(
             kind='DpgDrawLayer',
@@ -7703,6 +7756,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgDrawLayerDrawCmd": UiWidgetSpec(
             kind='DpgDrawLayerDrawCmd',
@@ -7779,6 +7833,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgDrawLine": UiWidgetSpec(
             kind='DpgDrawLine',
@@ -7867,6 +7922,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgDrawNode": UiWidgetSpec(
             kind='DpgDrawNode',
@@ -7907,6 +7963,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgDrawNodeDrawCmd": UiWidgetSpec(
             kind='DpgDrawNodeDrawCmd',
@@ -7947,6 +8004,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgDrawPolygon": UiWidgetSpec(
             kind='DpgDrawPolygon',
@@ -8035,6 +8093,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgDrawPolyline": UiWidgetSpec(
             kind='DpgDrawPolyline',
@@ -8123,6 +8182,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgDrawQuad": UiWidgetSpec(
             kind='DpgDrawQuad',
@@ -8247,6 +8307,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgDrawRectangle": UiWidgetSpec(
             kind='DpgDrawRectangle',
@@ -8383,6 +8444,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgDrawText": UiWidgetSpec(
             kind='DpgDrawText',
@@ -8471,6 +8533,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgDrawTriangle": UiWidgetSpec(
             kind='DpgDrawTriangle',
@@ -8583,6 +8646,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgDrawlist": UiWidgetSpec(
             kind='DpgDrawlist',
@@ -8700,6 +8764,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgDummy": UiWidgetSpec(
             kind='DpgDummy',
@@ -8716,6 +8781,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgDynamicTexture": UiWidgetSpec(
             kind='DpgDynamicTexture',
@@ -8780,6 +8846,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgEditedHandler": UiWidgetSpec(
             kind='DpgEditedHandler',
@@ -8796,6 +8863,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgErrorSeries": UiWidgetSpec(
             kind='DpgErrorSeries',
@@ -8908,6 +8976,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgFileDialog": UiWidgetSpec(
             kind='DpgFileDialog',
@@ -9066,6 +9135,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgFileExtension": UiWidgetSpec(
             kind='DpgFileExtension',
@@ -9154,6 +9224,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgFilterSet": UiWidgetSpec(
             kind='DpgFilterSet',
@@ -9218,6 +9289,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgFloat4Value": UiWidgetSpec(
             kind='DpgFloat4Value',
@@ -9258,6 +9330,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgFloatValue": UiWidgetSpec(
             kind='DpgFloatValue',
@@ -9298,6 +9371,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgFloatVectValue": UiWidgetSpec(
             kind='DpgFloatVectValue',
@@ -9338,6 +9412,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgFocusHandler": UiWidgetSpec(
             kind='DpgFocusHandler',
@@ -9354,6 +9429,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgFont": UiWidgetSpec(
             kind='DpgFont',
@@ -9418,6 +9494,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgFontChars": UiWidgetSpec(
             kind='DpgFontChars',
@@ -9458,6 +9535,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgFontRange": UiWidgetSpec(
             kind='DpgFontRange',
@@ -9510,6 +9588,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgFontRangeHint": UiWidgetSpec(
             kind='DpgFontRangeHint',
@@ -9550,6 +9629,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgFontRegistry": UiWidgetSpec(
             kind='DpgFontRegistry',
@@ -9606,6 +9686,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name='standard',
             default_attach_mount_point_names=('standard',),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgGroup": UiWidgetSpec(
             kind='DpgGroup',
@@ -9816,6 +9897,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name='standard',
             default_attach_mount_point_names=('standard',),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgHandlerRegistry": UiWidgetSpec(
             kind='DpgHandlerRegistry',
@@ -9856,6 +9938,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgHeatSeries": UiWidgetSpec(
             kind='DpgHeatSeries',
@@ -10016,6 +10099,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgHistogramSeries": UiWidgetSpec(
             kind='DpgHistogramSeries',
@@ -10176,6 +10260,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgHlineSeries": UiWidgetSpec(
             kind='DpgHlineSeries',
@@ -10204,6 +10289,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgHoverHandler": UiWidgetSpec(
             kind='DpgHoverHandler',
@@ -10220,6 +10306,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgImage": UiWidgetSpec(
             kind='DpgImage',
@@ -10426,6 +10513,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgImageButton": UiWidgetSpec(
             kind='DpgImageButton',
@@ -10649,6 +10737,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgImageSeries": UiWidgetSpec(
             kind='DpgImageSeries',
@@ -10761,6 +10850,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgInfLineSeries": UiWidgetSpec(
             kind='DpgInfLineSeries',
@@ -10825,6 +10915,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgInputDouble": UiWidgetSpec(
             kind='DpgInputDouble',
@@ -11095,6 +11186,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgInputDoublex": UiWidgetSpec(
             kind='DpgInputDoublex',
@@ -11354,6 +11446,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgInputFloat": UiWidgetSpec(
             kind='DpgInputFloat',
@@ -11624,6 +11717,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgInputFloatx": UiWidgetSpec(
             kind='DpgInputFloatx',
@@ -11883,6 +11977,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgInputInt": UiWidgetSpec(
             kind='DpgInputInt',
@@ -12141,6 +12236,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgInputIntx": UiWidgetSpec(
             kind='DpgInputIntx',
@@ -12388,6 +12484,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgInputText": UiWidgetSpec(
             kind='DpgInputText',
@@ -12766,6 +12863,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgInt4Value": UiWidgetSpec(
             kind='DpgInt4Value',
@@ -12806,6 +12904,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgIntValue": UiWidgetSpec(
             kind='DpgIntValue',
@@ -12846,6 +12945,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgItemActivatedHandler": UiWidgetSpec(
             kind='DpgItemActivatedHandler',
@@ -12891,6 +12991,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgItemActiveHandler": UiWidgetSpec(
             kind='DpgItemActiveHandler',
@@ -12936,6 +13037,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgItemClickedHandler": UiWidgetSpec(
             kind='DpgItemClickedHandler',
@@ -12993,6 +13095,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgItemDeactivatedAfterEditHandler": UiWidgetSpec(
             kind='DpgItemDeactivatedAfterEditHandler',
@@ -13038,6 +13141,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgItemDeactivatedHandler": UiWidgetSpec(
             kind='DpgItemDeactivatedHandler',
@@ -13083,6 +13187,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgItemDoubleClickedHandler": UiWidgetSpec(
             kind='DpgItemDoubleClickedHandler',
@@ -13140,6 +13245,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgItemEditedHandler": UiWidgetSpec(
             kind='DpgItemEditedHandler',
@@ -13185,6 +13291,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgItemFocusHandler": UiWidgetSpec(
             kind='DpgItemFocusHandler',
@@ -13242,6 +13349,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgItemHandlerRegistry": UiWidgetSpec(
             kind='DpgItemHandlerRegistry',
@@ -13282,6 +13390,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgItemHoverHandler": UiWidgetSpec(
             kind='DpgItemHoverHandler',
@@ -13339,6 +13448,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgItemResizeHandler": UiWidgetSpec(
             kind='DpgItemResizeHandler',
@@ -13384,6 +13494,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgItemScrollHandler": UiWidgetSpec(
             kind='DpgItemScrollHandler',
@@ -13429,6 +13540,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgItemToggledOpenHandler": UiWidgetSpec(
             kind='DpgItemToggledOpenHandler',
@@ -13474,6 +13586,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgItemVisibleHandler": UiWidgetSpec(
             kind='DpgItemVisibleHandler',
@@ -13519,6 +13632,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgKeyDownHandler": UiWidgetSpec(
             kind='DpgKeyDownHandler',
@@ -13576,6 +13690,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgKeyPressHandler": UiWidgetSpec(
             kind='DpgKeyPressHandler',
@@ -13633,6 +13748,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgKeyReleaseHandler": UiWidgetSpec(
             kind='DpgKeyReleaseHandler',
@@ -13690,6 +13806,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgKnobFloat": UiWidgetSpec(
             kind='DpgKnobFloat',
@@ -13889,6 +14006,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgLineSeries": UiWidgetSpec(
             kind='DpgLineSeries',
@@ -14013,6 +14131,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgListbox": UiWidgetSpec(
             kind='DpgListbox',
@@ -14199,6 +14318,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgLoadingIndicator": UiWidgetSpec(
             kind='DpgLoadingIndicator',
@@ -14388,6 +14508,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgMenu": UiWidgetSpec(
             kind='DpgMenu',
@@ -14521,6 +14642,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name='standard',
             default_attach_mount_point_names=('standard',),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgMenuBar": UiWidgetSpec(
             kind='DpgMenuBar',
@@ -14589,6 +14711,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name='standard',
             default_attach_mount_point_names=('standard',),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgMenuItem": UiWidgetSpec(
             kind='DpgMenuItem',
@@ -14747,6 +14870,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgMouseClickHandler": UiWidgetSpec(
             kind='DpgMouseClickHandler',
@@ -14804,6 +14928,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgMouseDoubleClickHandler": UiWidgetSpec(
             kind='DpgMouseDoubleClickHandler',
@@ -14861,6 +14986,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgMouseDownHandler": UiWidgetSpec(
             kind='DpgMouseDownHandler',
@@ -14918,6 +15044,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgMouseDragHandler": UiWidgetSpec(
             kind='DpgMouseDragHandler',
@@ -14987,6 +15114,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgMouseMoveHandler": UiWidgetSpec(
             kind='DpgMouseMoveHandler',
@@ -15032,6 +15160,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgMouseReleaseHandler": UiWidgetSpec(
             kind='DpgMouseReleaseHandler',
@@ -15089,6 +15218,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgMouseWheelHandler": UiWidgetSpec(
             kind='DpgMouseWheelHandler',
@@ -15134,6 +15264,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgNode": UiWidgetSpec(
             kind='DpgNode',
@@ -15272,6 +15403,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name='standard',
             default_attach_mount_point_names=('standard',),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgNodeAttribute": UiWidgetSpec(
             kind='DpgNodeAttribute',
@@ -15396,6 +15528,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgNodeEditor": UiWidgetSpec(
             kind='DpgNodeEditor',
@@ -15574,6 +15707,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name='node',
             default_attach_mount_point_names=('node', 'link',),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgNodeLink": UiWidgetSpec(
             kind='DpgNodeLink',
@@ -15638,6 +15772,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgPieSeries": UiWidgetSpec(
             kind='DpgPieSeries',
@@ -15786,6 +15921,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgPlot": UiWidgetSpec(
             kind='DpgPlot',
@@ -16289,6 +16425,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name='axis',
             default_attach_mount_point_names=('axis',),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgPlotAnnotation": UiWidgetSpec(
             kind='DpgPlotAnnotation',
@@ -16377,6 +16514,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgPlotAxis": UiWidgetSpec(
             kind='DpgPlotAxis',
@@ -16662,6 +16800,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgPlotLegend": UiWidgetSpec(
             kind='DpgPlotLegend',
@@ -16815,6 +16954,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgProgressBar": UiWidgetSpec(
             kind='DpgProgressBar',
@@ -16984,6 +17124,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgRadioButton": UiWidgetSpec(
             kind='DpgRadioButton',
@@ -17158,6 +17299,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgRawTexture": UiWidgetSpec(
             kind='DpgRawTexture',
@@ -17234,6 +17376,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgResizeHandler": UiWidgetSpec(
             kind='DpgResizeHandler',
@@ -17250,6 +17393,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgScatterSeries": UiWidgetSpec(
             kind='DpgScatterSeries',
@@ -17326,6 +17470,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgSelectable": UiWidgetSpec(
             kind='DpgSelectable',
@@ -17525,6 +17670,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgSeparator": UiWidgetSpec(
             kind='DpgSeparator',
@@ -17589,6 +17735,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgSeriesValue": UiWidgetSpec(
             kind='DpgSeriesValue',
@@ -17629,6 +17776,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgShadeSeries": UiWidgetSpec(
             kind='DpgShadeSeries',
@@ -17705,6 +17853,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgSimplePlot": UiWidgetSpec(
             kind='DpgSimplePlot',
@@ -17911,6 +18060,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgSliderDouble": UiWidgetSpec(
             kind='DpgSliderDouble',
@@ -18158,6 +18308,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgSliderDoublex": UiWidgetSpec(
             kind='DpgSliderDoublex',
@@ -18393,6 +18544,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgSliderFloat": UiWidgetSpec(
             kind='DpgSliderFloat',
@@ -18639,6 +18791,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgSliderFloatx": UiWidgetSpec(
             kind='DpgSliderFloatx',
@@ -18874,6 +19027,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgSliderInt": UiWidgetSpec(
             kind='DpgSliderInt',
@@ -19120,6 +19274,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgSliderIntx": UiWidgetSpec(
             kind='DpgSliderIntx',
@@ -19355,6 +19510,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgSpacer": UiWidgetSpec(
             kind='DpgSpacer',
@@ -19443,6 +19599,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgStage": UiWidgetSpec(
             kind='DpgStage',
@@ -19471,6 +19628,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgStagingContainer": UiWidgetSpec(
             kind='DpgStagingContainer',
@@ -19487,6 +19645,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgStairSeries": UiWidgetSpec(
             kind='DpgStairSeries',
@@ -19575,6 +19734,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgStaticTexture": UiWidgetSpec(
             kind='DpgStaticTexture',
@@ -19639,6 +19799,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgStemSeries": UiWidgetSpec(
             kind='DpgStemSeries',
@@ -19727,6 +19888,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgStringValue": UiWidgetSpec(
             kind='DpgStringValue',
@@ -19767,6 +19929,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgSubplots": UiWidgetSpec(
             kind='DpgSubplots',
@@ -20064,6 +20227,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgSyncedTables": UiWidgetSpec(
             kind='DpgSyncedTables',
@@ -20116,6 +20280,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgTab": UiWidgetSpec(
             kind='DpgTab',
@@ -20257,6 +20422,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgTabBar": UiWidgetSpec(
             kind='DpgTabBar',
@@ -20374,6 +20540,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgTabButton": UiWidgetSpec(
             kind='DpgTabButton',
@@ -20537,6 +20704,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgTable": UiWidgetSpec(
             kind='DpgTable',
@@ -21022,6 +21190,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name='row',
             default_attach_mount_point_names=('column', 'row',),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgTableCell": UiWidgetSpec(
             kind='DpgTableCell',
@@ -21086,6 +21255,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgTableColumn": UiWidgetSpec(
             kind='DpgTableColumn',
@@ -21378,6 +21548,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgTableRow": UiWidgetSpec(
             kind='DpgTableRow',
@@ -21458,6 +21629,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name='cell',
             default_attach_mount_point_names=('cell',),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgTemplateRegistry": UiWidgetSpec(
             kind='DpgTemplateRegistry',
@@ -21486,6 +21658,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgText": UiWidgetSpec(
             kind='DpgText',
@@ -21668,6 +21841,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgTextPoint": UiWidgetSpec(
             kind='DpgTextPoint',
@@ -21756,6 +21930,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgTextureRegistry": UiWidgetSpec(
             kind='DpgTextureRegistry',
@@ -21796,6 +21971,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgTheme": UiWidgetSpec(
             kind='DpgTheme',
@@ -21840,6 +22016,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name='component',
             default_attach_mount_point_names=('component',),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgThemeColor": UiWidgetSpec(
             kind='DpgThemeColor',
@@ -21904,6 +22081,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgThemeComponent": UiWidgetSpec(
             kind='DpgThemeComponent',
@@ -21972,6 +22150,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name='entry',
             default_attach_mount_point_names=('entry',),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgThemeStyle": UiWidgetSpec(
             kind='DpgThemeStyle',
@@ -22048,6 +22227,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgTimePicker": UiWidgetSpec(
             kind='DpgTimePicker',
@@ -22199,6 +22379,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgToggledOpenHandler": UiWidgetSpec(
             kind='DpgToggledOpenHandler',
@@ -22215,6 +22396,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgTooltip": UiWidgetSpec(
             kind='DpgTooltip',
@@ -22279,6 +22461,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgTreeNode": UiWidgetSpec(
             kind='DpgTreeNode',
@@ -22497,6 +22680,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgValueRegistry": UiWidgetSpec(
             kind='DpgValueRegistry',
@@ -22525,6 +22709,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgViewportDrawlist": UiWidgetSpec(
             kind='DpgViewportDrawlist',
@@ -22589,6 +22774,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgViewportMenuBar": UiWidgetSpec(
             kind='DpgViewportMenuBar',
@@ -22641,6 +22827,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgVisibleHandler": UiWidgetSpec(
             kind='DpgVisibleHandler',
@@ -22657,6 +22844,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgVlineSeries": UiWidgetSpec(
             kind='DpgVlineSeries',
@@ -22685,6 +22873,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name=None,
             default_attach_mount_point_names=(),
+            lifecycle=UiLifecycleSpec(),
         ),
         "DpgWindow": UiWidgetSpec(
             kind='DpgWindow',
@@ -23062,6 +23251,7 @@ class DearPyGuiUiLibrary:
             }),
             default_child_mount_point_name='standard',
             default_attach_mount_point_names=('menu_bar', 'standard',),
+            lifecycle=UiLifecycleSpec(),
         ),
     })
 

@@ -23,6 +23,7 @@ from pyrolyze.backends.model import (
     PropMode,
     TypeRef,
     UiEventSpec,
+    UiLifecycleSpec,
     UiMountPointLearning,
     UiParamSpec,
     UiPropSpec,
@@ -32,6 +33,9 @@ from pyrolyze.backends.model import (
 
 ITEMS = "pyrolyze_dearpygui.items"
 GEN_MOD = "pyrolyze_dearpygui.generated_library"
+
+# Every generated widget accepts the default lifecycle handler props.
+_GENERATED_LIFECYCLE = UiLifecycleSpec()
 
 # Hand-authored mountable classes (factory coverage); everything else uses M_<factory>.
 HAND_MOUNTED: dict[str, str] = {
@@ -237,6 +241,7 @@ def build_widget_spec(item: DpgCanonicalMountable, *, ui_kind: str) -> UiWidgetS
         mount_points=mps,
         default_child_mount_point_name=default_child,
         default_attach_mount_point_names=default_attach,
+        lifecycle=_GENERATED_LIFECYCLE,
     )
 
 
@@ -338,6 +343,15 @@ def _render_mount_point(mp: MountPointSpec) -> list[str]:
     return lines
 
 
+def _render_lifecycle(lifecycle: UiLifecycleSpec) -> str:
+    if lifecycle == _GENERATED_LIFECYCLE:
+        return "UiLifecycleSpec()"
+    return (
+        f"UiLifecycleSpec(mount_prop={lifecycle.mount_prop!r}, "
+        f"unmount_prop={lifecycle.unmount_prop!r})"
+    )
+
+
 def _render_widget_spec(kind: str, spec: UiWidgetSpec) -> list[str]:
     lines: list[str] = [f'        "{kind}": UiWidgetSpec(']
     lines.append(f'            kind={kind!r},')
@@ -378,6 +392,8 @@ def _render_widget_spec(kind: str, spec: UiWidgetSpec) -> list[str]:
     else:
         da = "()"
     lines.append(f"            default_attach_mount_point_names={da},")
+    if spec.lifecycle is not None:
+        lines.append(f"            lifecycle={_render_lifecycle(spec.lifecycle)},")
     lines.append("        ),")
     return lines
 
@@ -405,6 +421,7 @@ def render_generated_library_py(specs: Mapping[str, UiWidgetSpec]) -> str:
         "    PropMode,",
         "    TypeRef,",
         "    UiEventSpec,",
+        "    UiLifecycleSpec,",
         "    UiParamSpec,",
         "    UiPropSpec,",
         "    UiWidgetSpec,",
