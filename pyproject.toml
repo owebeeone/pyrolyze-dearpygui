@@ -10,7 +10,7 @@ readme = "README.md"
 license = "LGPL-2.1-or-later"
 license-files = ["LICENSE"]
 requires-python = ">=3.12"
-dependencies = ["pyrolyze>=0.1.0rc4,<0.2", "dearpygui>=2.0,<3"]
+dependencies = ["pyrolyze>=0.1.0rc5,<0.2", "dearpygui>=2.0,<3"]
 
 [project.optional-dependencies]
 test = ["pytest>=8,<10"]
