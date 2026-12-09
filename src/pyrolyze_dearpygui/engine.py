@@ -6,6 +6,8 @@ Use :class:`~pyrolyze_dearpygui.host.RecordingDpgHost` for unit tests and
 
 from __future__ import annotations
 
+from collections.abc import Iterator
+from contextlib import contextmanager
 from typing import Any, Callable, Mapping
 
 from pyrolyze.api import MISSING, UIElement
@@ -54,6 +56,22 @@ class DpgMountableEngine(MountableEngine):
             connect_event_signal=connect_dpg_event_signal,
             dispose_mountable=_dispose_dpg_item,
         )
+
+    @contextmanager
+    def _operation_scope(self) -> Iterator[None]:
+        tok = dpg_host_token(self._dpg_host)
+        try:
+            yield
+        finally:
+            dpg_host_reset(tok)
+
+    @contextmanager
+    def _node_scope(self, slot_id: Any | None) -> Iterator[None]:
+        tok = dpg_slot_token(slot_id)
+        try:
+            yield
+        finally:
+            dpg_slot_reset(tok)
 
     def mount(
         self,
