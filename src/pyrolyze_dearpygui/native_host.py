@@ -4,6 +4,9 @@ from __future__ import annotations
 
 from collections.abc import Callable
 from dataclasses import dataclass, field
+import logging
+from queue import Empty, SimpleQueue
+import threading
 from typing import Any, Sequence
 
 from pyrolyze.api import ComponentMetadata, UIElement
@@ -15,6 +18,9 @@ from pyrolyze_dearpygui.host import DpgRuntimeHost
 from pyrolyze_dearpygui.live_host import LiveDpgHost
 
 
+_LOGGER = logging.getLogger(__name__)
+
+
 @dataclass(slots=True)
 class NativeDearPyGuiHost:
     """Holds a live DearPyGui context, staging host, and mountable engine."""
@@ -22,17 +28,37 @@ class NativeDearPyGuiHost:
     dpg_host: DpgRuntimeHost
     engine: DpgMountableEngine
     root_node: MountedMountableNode | None = None
+    frame_callbacks: list[Callable[[], None]] = field(default_factory=list)
+    closed: bool = False
 
     def run(self) -> None:
-        """Block with ``dearpygui.start_dearpygui()`` until the viewport exits."""
+        """Run the DearPyGui frame loop until the viewport exits or the host closes.
+
+        Before each frame it runs ``frame_callbacks``; a :class:`DpgRoot`
+        registers its :meth:`DpgRoot.drain` there to apply updates posted from
+        other threads. Closing the host inside the loop (a root closed from a
+        handler, or retired by a native fault) ends the loop: no DearPyGui call
+        is made after the context is destroyed.
+        """
 
         import dearpygui.dearpygui as dpg
 
-        dpg.start_dearpygui()
+        while not self.closed and dpg.is_dearpygui_running():
+            self.run_frame_callbacks()
+            if self.closed:
+                break
+            dpg.render_dearpygui_frame()
+
+    def run_frame_callbacks(self) -> None:
+        """Run every registered frame callback once, on the render thread."""
+
+        for callback in list(self.frame_callbacks):
+            callback()
 
     def close(self) -> None:
         """Clear mount bookkeeping and destroy the DearPyGui context."""
 
+        self.closed = True
         root_node = self.root_node
         self.root_node = None
         try:
@@ -103,6 +129,9 @@ class DpgRoot:
     context: RenderContext | DirectRenderContext
     closed: bool = False
     _flush_depth: int = field(default=0, init=False, repr=False)
+    _render_thread_id: int = field(default_factory=threading.get_ident, init=False, repr=False)
+    _pending: SimpleQueue[Callable[[], None]] = field(default_factory=SimpleQueue, init=False, repr=False)
+    _mounting: bool = field(default=False, init=False, repr=False)
 
     @property
     def _is_direct(self) -> bool:
@@ -119,6 +148,49 @@ class DpgRoot:
         reconcile_window_content(self.host, self.context.committed_ui())
 
     def post_flush(self, flush: Callable[[], None]) -> None:
+        """Run ``flush`` on the render thread.
+
+        On the render thread (the thread that mounted the root) it runs at
+        once. From any other thread it is queued and runs on the next
+        :meth:`drain`, which the host's frame loop calls before each frame.
+        While the root is being mounted it is queued too, and ``mount_root``
+        drains it once the root is published, so an update requested during
+        mount (by a mount effect, say) follows the normal update rules instead
+        of failing the mount. A flush posted while another flush is running
+        is queued as well, so flushes never nest: a chain of updates that
+        keep failing runs one flush per drain step instead of growing the
+        stack.
+        """
+        if self.closed:
+            return
+        if (
+            self._mounting
+            or self._flush_depth > 0
+            or threading.get_ident() != self._render_thread_id
+        ):
+            self._pending.put(flush)
+            return
+        self._run_flush(flush)
+
+    def drain(self) -> None:
+        """Run the flushes queued from other threads, in posting order.
+
+        Call it on the render thread; ``NativeDearPyGuiHost.run`` does so
+        before each frame. A flush that raises is logged and the drain
+        continues, so one failing update neither stops the frame loop nor
+        holds back the updates queued after it.
+        """
+        while not self.closed:
+            try:
+                flush = self._pending.get_nowait()
+            except Empty:
+                return
+            try:
+                self._run_flush(flush)
+            except Exception:
+                _LOGGER.exception("DearPyGui flush %r raised; dropping it", flush)
+
+    def _run_flush(self, flush: Callable[[], None]) -> None:
         if self.closed:
             return
         self._flush_depth += 1
@@ -141,6 +213,8 @@ class DpgRoot:
         self._retire()
 
     def _retire(self) -> None:
+        if self.drain in self.host.frame_callbacks:
+            self.host.frame_callbacks.remove(self.drain)
         try:
             self.context.unmount()
         finally:
@@ -165,13 +239,23 @@ def mount_root(
     configure_store: Callable[[AppContextStore], None] | None = None,
     host: NativeDearPyGuiHost | None = None,
 ) -> DpgRoot:
-    """Mount ``component(*args)`` as a root in a DearPyGui host."""
+    """Mount ``component(*args)`` as a root in a DearPyGui host.
+
+    Updates posted from other threads (store notifications, worker setters)
+    are queued and applied on the render thread by :meth:`DpgRoot.drain`.
+    ``host.run()`` calls it before every frame. An application that drives its
+    own frame loop instead of ``host.run()`` must call
+    ``host.run_frame_callbacks()`` once per frame; with
+    ``dearpygui.start_dearpygui()`` queued updates are never applied.
+    """
     meta = getattr(component, "_pyrolyze_meta", None)
     if not isinstance(meta, ComponentMetadata) or meta._func is None:
         raise RuntimeError(
             f"component {getattr(component, '__name__', repr(component))} "
             "was not compiled by PyRolyze"
         )
+    # Resolve (and validate) the runtime mode before allocating a host.
+    direct = is_direct_mode()
     target_host = host if host is not None else create_host(
         title=title,
         width=width,
@@ -182,7 +266,7 @@ def mount_root(
     store = AppContextStore(host_app=target_host.dpg_host)
     if configure_store is not None:
         configure_store(store)
-    if is_direct_mode():
+    if direct:
         def on_root_replaced(replaced: MountedMountableNode) -> None:
             target_host.root_node = replaced
 
@@ -193,22 +277,34 @@ def mount_root(
         )
         root = DpgRoot(host=target_host, context=context)
         context.set_flush_poster(root.post_flush)
+        # A native fault retires the context; close the root with it.
+        context.set_on_retired(root.close)
+        target_host.frame_callbacks.append(root.drain)
+        root._mounting = True
         try:
             target_host.root_node = context.mount(component, *args)
         except BaseException:
             root.close()
             raise
+        finally:
+            root._mounting = False
+        root.drain()
         return root
 
     context_tx = RenderContext(app_context_store=store)
     root = DpgRoot(host=target_host, context=context_tx)
     context_tx.set_flush_poster(root.post_flush)
+    target_host.frame_callbacks.append(root.drain)
+    root._mounting = True
     try:
         context_tx.mount(lambda: meta._func(context_tx, dirtyof(), *args))
         root.reconcile()
     except BaseException:
         root.close()
         raise
+    finally:
+        root._mounting = False
+    root.drain()
     return root
 
 
