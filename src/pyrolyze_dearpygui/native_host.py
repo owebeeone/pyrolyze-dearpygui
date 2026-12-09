@@ -297,7 +297,11 @@ def mount_root(
     target_host.frame_callbacks.append(root.drain)
     root._mounting = True
     try:
-        context_tx.mount(lambda: meta._func(context_tx, dirtyof(), *args))
+        # The root's arguments never change after mounting. Mark them clean so a
+        # re-render skips children whose inputs come only from those arguments;
+        # an empty dirty state would treat every argument as changed.
+        root_dirty_state = dirtyof(**{name: False for name in meta.param_names})
+        context_tx.mount(lambda: meta._func(context_tx, root_dirty_state, *args))
         root.reconcile()
     except BaseException:
         root.close()
